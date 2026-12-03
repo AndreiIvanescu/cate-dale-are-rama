@@ -1,0 +1,7 @@
+Câte dale are rama?
+Proiectul „Câte dale are rama?” · GitHub: AndreiIvanescu
+Sursă: https://andreiivanescu.github.io/cate-dale-are-rama/
+
+Setul didactic, inclusiv fișa, grafica, videoclipul și testul, este pus la dispoziție sub licența Creative Commons Atribuire 4.0 Internațional (CC BY 4.0).
+Textul licenței: https://creativecommons.org/licenses/by/4.0/legalcode
+Rezumat în română: https://creativecommons.org/licenses/by/4.0/deed.ro
